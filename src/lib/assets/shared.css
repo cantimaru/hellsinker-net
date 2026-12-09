@@ -96,6 +96,21 @@ p {
 	font-family: 'Unnamed771', Courier New;
 }
 
+.charahero { position: relative; isolation: isolate; }
+.charahero img { display: block; width: 100%; }
+.charahero::before,
+.charahero::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background: white;
+	pointer-events: none;
+}
+.charahero::before { clip-path: polygon(0 0, 0 0, 8% 100%, 0 100%) }
+.charahero::after {	clip-path: polygon(101% 0, 90% 0, 100% 100%, 100% 100%) }
+
+
 /* titillium-web-latin-200-normal */
 @font-face {
   font-family: 'Titillium Web';

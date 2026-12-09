@@ -1,5 +1,5 @@
 <script>
-	import TrackGrid from '$lib/tracks.svelte'
+	import TrackGrid from "$lib/tracks.svelte";
 
 	const tracks = [
 		{
@@ -79,6 +79,7 @@
 			track: "TR_14",
 			fanTitle: "ON THE MEDALLION",
 			desc: "SEGMENT 5 - SOL Side",
+			motifs: ["TR_06"],
 		},
 		{
 			track: "TR_15",
@@ -188,7 +189,7 @@
 			track: "TR_36",
 			fanTitle: "LOST PROPERTY 771",
 			desc: "True Finale",
-			motifs: ["TR_03"],
+			motifs: ["TR_03", "TR_06"],
 		},
 		{
 			track: "TR_37",
@@ -211,7 +212,16 @@
 			track: "TR_40",
 			fanTitle: "THE WAY OF ALL FLESH",
 			desc: "Second Extra Stage.",
-			motifs: ["TR_00", "TR_10", "TR_14", "TR_15", "TR_21", "TR_39"],
+			motifs: [
+				"TR_00",
+				"TR_05",
+				"TR_06",
+				"TR_10",
+				"TR_14",
+				"TR_15",
+				"TR_21",
+				"TR_39",
+			],
 		},
 		{
 			track: "TR_41",
@@ -253,21 +263,21 @@
 		with. Additionally, tracks will list any leitmotifs (reoccuring
 		melodies) - if any - heard in prior tracks <i>only</i>, due to the
 		linear nature of the game and soundtrack.<br />
-		<small
-			>Someday, it'd be neat to find the sound sources for Hellsinker's
-			OST.</small
-		>
+		<small>
+			Someday, it'd be neat to find the sound sources for Hellsinker's
+			OST.<br>Unfun fact: some very specific leitmotifs might be inaudible
+			with bad headphones!
+		</small>
 	</p>
 
 	<TrackGrid {tracks} />
-	
 
 	<p>
-		<small
-			>It's rather interesting how SEGMENT 2 BEHIND's theme is the
+		<small>
+			It's rather interesting how SEGMENT 2 BEHIND's theme is the
 			most-referenced despite the low percieved significance of that
-			stage.</small
-		>
+			stage.
+		</small>
 	</p>
 
 	<hr />

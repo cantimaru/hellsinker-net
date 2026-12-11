@@ -6,7 +6,11 @@
 	{#each tracks as track}
 		{@const bgUrl = `url('/img/music/${track.track}.png')`}
 		<article class="track-panel" style="--bg-image: {bgUrl}">
-			<h2 class="trackid">{track.track}</h2>
+			<div class="flex items-justify justify-between">
+				<h2 class="trackid">{track.track}</h2>
+				<!-- play button goes here opposite of title -->
+				<h2 class="text-amber-100">PLAY BUTTON HERE</h2>
+			</div>
 			<h4 class="fan-title">{track.fanTitle}</h4>
 
 			<span class="track-desc">
@@ -20,11 +24,11 @@
 </div>
 
 <style>
-	h1 {
+	/* h1 {
 		font-size: 1.6rem;
 		margin: 0 0 0.75rem 1rem;
 		letter-spacing: 0.04em;
-	}
+	} */
 
 	.grid {
 		display: grid;

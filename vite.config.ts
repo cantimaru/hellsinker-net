@@ -5,6 +5,14 @@ import adapter from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 
 export default defineConfig({
+	server: {
+		proxy: {
+			'^/files/Hellsinker(%20| )OST/': {
+				target: 'https://hellsinker.net',
+				changeOrigin: true
+			}
+		}
+	},
 	plugins: [
 		tailwindcss(),
 		sveltekit({

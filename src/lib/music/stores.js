@@ -30,6 +30,7 @@ export const trackList = writable([
         track: "TR_01",
         fanTitle: "EDGE OF THE GARDEN",
         desc: "SEGMENT 1 BEHIND",
+        link: "/files/Hellsinker OST/01 Menu 1.flac"
     },
     {
         track: "TR_02",

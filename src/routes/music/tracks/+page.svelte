@@ -43,7 +43,7 @@
 	<Track
 		title='Hellinker'
 		artist='TONNOR'
-		file='https://hellsinker.net/files/Hellsinker OST/01 Menu 1.flac'
+		file='/files/Hellsinker OST/01 Menu 1.flac'
 	/>
 
 

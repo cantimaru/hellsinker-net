@@ -11,7 +11,7 @@
 		loadTrack,
 		playIndex,
 	} from "./stores.js";
-	import { format } from "./utils.ts";
+	import { format } from "./utils";
 
 	let duration = $state(0);
 	let currentTime = $state(0);

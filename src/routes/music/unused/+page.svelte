@@ -1,11 +1,10 @@
 <script>
-	import TrackGrid from "$lib/tracks.svelte";
+	import TrackGrid from "$lib/tracksGrid.svelte";
 	import { unusedTrackList } from "$lib/music/stores";
 
-	const tracks = unusedTrackList;
 </script>
 
 <main>
 	<h1>Unused Tracks</h1>
-	<TrackGrid {tracks} />
+	<TrackGrid tracks={unusedTrackList} />
 </main>

@@ -1,8 +1,8 @@
 <script>
 	import { demo95Tracklist } from "$lib/music/stores";
-	import TrackGrid from "$lib/tracks.svelte";
+	import TrackGrid from "$lib/tracksGrid.svelte";
 
-	const tracks = demo95Tracklist;
+	
 </script>
 
 <main>
@@ -15,5 +15,5 @@
 		and Hellsinker finding its own footing. Lots of SFX were also
 		prototyped.
 	</p>
-	<TrackGrid {tracks} />
+	<TrackGrid tracks={demo95Tracklist} />
 </main>

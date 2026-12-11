@@ -1,8 +1,6 @@
 <script>
-	import TrackGrid from "$lib/tracks.svelte";
+	import TrackGrid from "$lib/tracksGrid.svelte";
 	import { trackList } from "$lib/music/stores";
-	const tracks = trackList;
-
 	import Controls from "$lib/music/controls.svelte";
 	import Track from "$lib/music/track.svelte";
 </script>
@@ -24,7 +22,7 @@
 		</small>
 	</p>
 
-	<TrackGrid {tracks} />
+	<TrackGrid tracks={trackList} />
 
 	<p>
 		<small>
@@ -36,7 +34,7 @@
 
 	<hr />
 
-	<div class="app">
+	<!-- <div class="app">
 		<Controls />
 
 		<Track
@@ -44,7 +42,7 @@
 			artist="TONNOR"
 			file="/files/Hellsinker OST/01 Menu 1.flac"
 		/>
-	</div>
+	</div> -->
 </main>
 <!-- /mnt/hd1/music/Hellsinker OST
 /usr/share/nginx/html/files/music -->

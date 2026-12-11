@@ -1,5 +1,5 @@
 <script>
-	import TrackGrid from "$lib/tracks.svelte";
+	import TrackGrid from "$lib/tracksGrid.svelte";
 </script>
 
 <main>

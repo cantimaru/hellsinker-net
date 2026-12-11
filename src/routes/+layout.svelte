@@ -135,7 +135,7 @@
 			</ul>
 		</nav>
 
-		<main class="app-content">
+		<main class="wrapper">
 			{@render children()}
 		</main>
 
@@ -198,6 +198,24 @@
 		grid-column: 2;
 		padding: 2rem;
 		background-color: white;
+	}
+
+	.wrapper {
+		padding: 2rem;
+		display:flex;
+		flex-direction :column;
+		width: 100%;
+		height: 100%;
+		overflow: hidden;
+		background-color: white;
+	}
+
+	.wrapper > :global(*){
+		max-width: 100%;
+    	max-height: 100%;
+    	min-width: 0;  /* Overrides flexbox default min-width: auto */
+    	min-height: 0; /* Overrides flexbox default min-height: auto */
+    	box-sizing: border-box;
 	}
 
 	.app-footer {

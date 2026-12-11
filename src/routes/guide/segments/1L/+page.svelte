@@ -2,9 +2,8 @@
 	import Segment from "../segment.svelte";
 	import Dialogue from "../dialogue.svelte";
 </script>
-<Segment>
-	
-</Segment>
+
+<Segment></Segment>
 <hr />
 
 <details class="dlg">

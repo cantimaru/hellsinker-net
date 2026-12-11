@@ -1,6 +1,6 @@
 <p>
-	this is a collection of shit that was cut from the game uhhhhhh  you know the usual im just gonna dump some shit here for me to get
-	back to later lelelele
+	this is a collection of shit that was cut from the game uhhhhhh you know the
+	usual im just gonna dump some shit here for me to get back to later lelelele
 </p>
 <pre class="text-sm">
     どうして今になってこんな処に?

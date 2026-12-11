@@ -1,7 +1,6 @@
 <script>
 	import Segment from "../segment.svelte";
 </script>
-<Segment>
-	
-</Segment>
+
+<Segment></Segment>
 <hr />

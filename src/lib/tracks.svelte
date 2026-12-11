@@ -43,8 +43,8 @@
 		min-height: 140px;
 		padding: 0.6rem 0.7rem 0.7rem;
 		background-color: #111;
-		background-image: linear-gradient(to bottom, #00000000, #000000ff),
-			var(--bg-image);
+		background-image:
+			linear-gradient(to bottom, #00000000, #000000ff), var(--bg-image);
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;

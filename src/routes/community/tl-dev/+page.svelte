@@ -29,9 +29,9 @@
 		>
 			over here.
 		</a>
-		It fixes a few minor issues over the initial release. Check it out. Huge
-		huge huge thanks to Nazerine and Halbarad for doing the translation and image
-		editing respectively.
+		It fixes a few minor issues over the initial release. Check it out. Huge huge
+		huge thanks to Nazerine and Halbarad for doing the translation and image editing
+		respectively.
 	</p>
 
 	<h2>

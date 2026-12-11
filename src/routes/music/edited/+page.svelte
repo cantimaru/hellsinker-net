@@ -5,7 +5,10 @@
 <main>
 	<h1>"Custom Sequence Order"</h1>
 
-	<p>Nautichor's edited order of the OST. This is a WIP for the 2-loop/immersion ost.</p>
+	<p>
+		Nautichor's edited order of the OST. This is a WIP for the
+		2-loop/immersion ost.
+	</p>
 
 	<ol>
 		<li>TR_00 – THE GRAVEYARD</li>

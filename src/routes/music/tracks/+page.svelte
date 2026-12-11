@@ -1,7 +1,7 @@
 <script>
 	import TrackGrid from "$lib/tracks.svelte";
 	import { trackList } from "$lib/music/stores";
-	const tracks = trackList
+	const tracks = trackList;
 
 	import Controls from "$lib/music/controls.svelte";
 	import Track from "$lib/music/track.svelte";
@@ -19,8 +19,8 @@
 		linear nature of the game and soundtrack.<br />
 		<small>
 			Someday, it'd be neat to find the sound sources for Hellsinker's
-			OST.<br>Unfun fact: some very specific leitmotifs might be inaudible
-			with bad headphones!
+			OST.<br />Unfun fact: some very specific leitmotifs might be
+			inaudible with bad headphones!
 		</small>
 	</p>
 
@@ -36,18 +36,15 @@
 
 	<hr />
 
-	<div class='app'>
-	
-	<Controls/>
-			
-	<Track
-		title='Hellinker'
-		artist='TONNOR'
-		file='/files/Hellsinker OST/01 Menu 1.flac'
-	/>
+	<div class="app">
+		<Controls />
 
-
-</div>
+		<Track
+			title="Hellinker"
+			artist="TONNOR"
+			file="/files/Hellsinker OST/01 Menu 1.flac"
+		/>
+	</div>
 </main>
 <!-- /mnt/hd1/music/Hellsinker OST
 /usr/share/nginx/html/files/music -->

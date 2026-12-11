@@ -3,8 +3,9 @@
 <p>
 	The majority of the contents on this page are paraphrased from the <a
 		href="https://hellsinker-instruction.firebaseapp.com/instruction_e/"
-		>Hellsinker manual</a
-	> included in the game files.
+	>
+		Hellsinker manual
+	</a> included in the game files.
 </p>
 <!-- remind me to migrate hosting of the manual to my server or a subdomain or something idont fucking know !!!!!!!!!!! -->
 <br />

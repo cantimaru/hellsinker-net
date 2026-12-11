@@ -44,7 +44,9 @@
 	let handlePressed = $state(false);
 	let keyboardActive = false;
 
-	const percentageValue = $derived(percentOf(alignValueToStep(clampValue(value))));
+	const percentageValue = $derived(
+		percentOf(alignValueToStep(clampValue(value))),
+	);
 
 	function percentOf(v: number): number {
 		if (max === min) return 0;
@@ -69,7 +71,9 @@
 		return parseFloat(clampValue(aligned).toFixed(precision));
 	}
 
-	function normalisedClient(event: MouseEvent | TouchEvent): MouseEvent | Touch {
+	function normalisedClient(
+		event: MouseEvent | TouchEvent,
+	): MouseEvent | Touch {
 		return "touches" in event ? event.touches[0] : event;
 	}
 
@@ -80,7 +84,9 @@
 
 	function targetIsHandle(element: Node | null): boolean {
 		const handles = slider.querySelectorAll(".handle");
-		return Array.from(handles).some((h) => h === element || h.contains(element));
+		return Array.from(handles).some(
+			(h) => h === element || h.contains(element),
+		);
 	}
 
 	function setValue(v: number) {
@@ -159,7 +165,11 @@
 
 	function bodyInteractStart(event: MouseEvent | TouchEvent) {
 		keyboardActive = false;
-		if (focus && event.target !== slider && !slider.contains(event.target as Node | null)) {
+		if (
+			focus &&
+			event.target !== slider &&
+			!slider.contains(event.target as Node | null)
+		) {
 			focus = false;
 		}
 	}
@@ -172,7 +182,10 @@
 
 	function bodyMouseUp(event: MouseEvent) {
 		const element = event.target as Node | null;
-		if (handleActivated && (element === slider || slider.contains(element))) {
+		if (
+			handleActivated &&
+			(element === slider || slider.contains(element))
+		) {
 			focus = true;
 			if (!targetIsHandle(element)) {
 				handleInteract(eventPosition(event));
@@ -190,7 +203,10 @@
 	}
 
 	function bodyKeyDown(event: KeyboardEvent) {
-		if (event.target === slider || slider.contains(event.target as Node | null)) {
+		if (
+			event.target === slider ||
+			slider.contains(event.target as Node | null)
+		) {
 			keyboardActive = true;
 		}
 	}
@@ -252,7 +268,9 @@
 	<span
 		class="fill"
 		class:square
-		style="{vertical ? 'top' : 'left'}: 0%; {vertical ? 'bottom' : 'right'}: {100 - percentageValue}%;"
+		style="{vertical ? 'top' : 'left'}: 0%; {vertical
+			? 'bottom'
+			: 'right'}: {100 - percentageValue}%;"
 	></span>
 </div>
 

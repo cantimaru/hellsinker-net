@@ -76,11 +76,23 @@
 		color: #fff;
 		transition: filter 100ms ease;
 	}
-	.box:hover { filter: brightness(1.5); }
-	.box--top { --box-color: #8b2020; min-height: 80px; }
-	.box--chara { --box-color: #174e5a; cursor: pointer; }
-	.box--sys { --box-color: #4b356b; }
-	.box--seg { --box-color: #66501b; }
+	.box:hover {
+		filter: brightness(1.5);
+	}
+	.box--top {
+		--box-color: #8b2020;
+		min-height: 80px;
+	}
+	.box--chara {
+		--box-color: #174e5a;
+		cursor: pointer;
+	}
+	.box--sys {
+		--box-color: #4b356b;
+	}
+	.box--seg {
+		--box-color: #66501b;
+	}
 
 	.chars:focus-visible ~ .selector__row .box--chara {
 		outline: 2px solid #fff;

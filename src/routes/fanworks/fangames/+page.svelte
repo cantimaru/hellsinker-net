@@ -1,5 +1,5 @@
 <script>
-    const games = [
+	const games = [
 		{
 			name: "Tobarinker // とばりんかー",
 			developer: "Trickster Jam",
@@ -28,5 +28,5 @@
 </script>
 
 <main>
-<h1>Games</h1>
+	<h1>Games</h1>
 </main>

@@ -1,5 +1,5 @@
 <script>
-    const albums = [
+	const albums = [
 		{
 			name: "Without reStraint",
 			artist: "Sound Ave.",
@@ -22,6 +22,5 @@
 </script>
 
 <main>
-<h1>Albums</h1>
-    
+	<h1>Albums</h1>
 </main>

@@ -2,16 +2,38 @@
 	import { segments } from "$lib/segments.js";
 	const canv = { x: -150, y: -52, w: 645, h: 710 };
 	const bld = { w: 210, h: (210 * 85) / 444, angle: 14 };
-	const out = [ [0.5, 50.6], [11.3, 2.4], [92.6, 2.4], [99.3, 41.2], [96.6, 65.9], [74.8, 65.9], [72.3, 97.6], [16.2, 97.6], ];
-	const pts = out.map( ([px, py]) => `${(px / 100) * bld.w},${(py / 100) * bld.h}`, ).join(" ");
+	const out = [
+		[0.5, 50.6],
+		[11.3, 2.4],
+		[92.6, 2.4],
+		[99.3, 41.2],
+		[96.6, 65.9],
+		[74.8, 65.9],
+		[72.3, 97.6],
+		[16.2, 97.6],
+	];
+	const pts = out
+		.map(([px, py]) => `${(px / 100) * bld.w},${(py / 100) * bld.h}`)
+		.join(" ");
 	const stxt = {
 		title: { x: 0.12, flipX: 0.29, y: 0.32, size: 0.4, weight: 600 },
 		sub: { x: 0.2, flipX: 0.29, y: 0.76, size: 0.25, weight: 500 },
 	};
-	const bring = { cx: 187, cy: 303, rx: 130, ry: 330, tilt: -8, stroke: 8, dash: 4, gap: 5, speed: 14, };
+	const bring = {
+		cx: 187,
+		cy: 303,
+		rx: 130,
+		ry: 330,
+		tilt: -8,
+		stroke: 8,
+		dash: 4,
+		gap: 5,
+		speed: 14,
+	};
 	// ramanujan good read
 	const { rx: a, ry: b } = bring;
-	const perimeter = Math.PI * (3 * (a + b) - Math.sqrt((3 * a + b) * (a + 3 * b)));
+	const perimeter =
+		Math.PI * (3 * (a + b) - Math.sqrt((3 * a + b) * (a + 3 * b)));
 	const count = Math.round(perimeter / (bring.dash + bring.gap));
 	const period = perimeter / count;
 	const dash = (period * bring.dash) / (bring.dash + bring.gap);
@@ -20,7 +42,13 @@
 		: "";
 	const sides = [
 		{ text: "SEGMENT LOCATION", x: -106, y: 338, size: 80, turn: 90 },
-		{ text: "GRAVEYARD's CURRENT ORDER", x: 466, y: 338, size: 50, turn: -90, },
+		{
+			text: "GRAVEYARD's CURRENT ORDER",
+			x: 466,
+			y: 338,
+			size: 50,
+			turn: -90,
+		},
 	];
 	const href = (id) => `/guide/segments/${id}`;
 </script>

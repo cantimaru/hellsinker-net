@@ -29,12 +29,42 @@
 		{ href: "/story", label: "Story", icon: star0, indent: 1 },
 		{ href: "/guide", label: "Game Guide", icon: blueArrow, indent: 1 },
 		{ href: "/guide/howto", label: "Primer", icon: blueArrow, indent: 2 },
-		{ href: "/guide/howto/deadliar", label: "DEADLIAR", icon: greenSquare, indent: 3 },
-		{ href: "/guide/howto/fossilmaiden", label: "FOSSILMAIDEN", icon: greenSquare, indent: 3 },
-		{ href: "/guide/howto/minogame", label: "MINOGAME", icon: greenSquare, indent: 3 },
-		{ href: "/guide/howto/kagura", label: "KAGURA", icon: greenSquare, indent: 3 },
-		{ href: "/guide/segments", label: "Segments", icon: blueArrow, indent: 2 },
-		{ href: "/guide/prayers", label: "Bestiary", icon: blueArrow, indent: 2 },
+		{
+			href: "/guide/howto/deadliar",
+			label: "DEADLIAR",
+			icon: greenSquare,
+			indent: 3,
+		},
+		{
+			href: "/guide/howto/fossilmaiden",
+			label: "FOSSILMAIDEN",
+			icon: greenSquare,
+			indent: 3,
+		},
+		{
+			href: "/guide/howto/minogame",
+			label: "MINOGAME",
+			icon: greenSquare,
+			indent: 3,
+		},
+		{
+			href: "/guide/howto/kagura",
+			label: "KAGURA",
+			icon: greenSquare,
+			indent: 3,
+		},
+		{
+			href: "/guide/segments",
+			label: "Segments",
+			icon: blueArrow,
+			indent: 2,
+		},
+		{
+			href: "/guide/prayers",
+			label: "Bestiary",
+			icon: blueArrow,
+			indent: 2,
+		},
 		{ href: "/music", label: "Music", icon: blueArrow, indent: 1 },
 		{ href: "/cut-content", label: "Cut Content", icon: life, indent: 1 },
 		{ href: "/downloads", label: "Downloads", icon: down },
@@ -60,45 +90,48 @@
 		<nav class="app-toc">
 			<ul class="navList">
 				{#each navItems as item}
-	<li style="padding-left: {Number(item.indent ?? 0) * 1.25}rem;">
-		{#if item.href}
-			<a
-				href={item.href}
-				aria-current={
-						item.href === "/music"
-						? page.url.pathname.startsWith("/music")
-						: item.href === "/fanworks"
-						? page.url.pathname.startsWith("/fanworks")
-						: item.href === "/art"
-						? page.url.pathname.startsWith("/art")
-						: page.url.pathname === item.href
-						// these are proprietary so that subroutes still highlight their parent within the TOC I KNOw there's a better way to do this but i can't be arsed to make it look all pretty currently
-				}
-			>
-				<img
-					src={item.icon}
-					width="16"
-					height="16"
-					alt="■"
-					class="object-contain"
-				/>
-				{item.label}
-			</a>
-		{:else}
-			<div>
-				<img
-					src={item.icon}
-					width="16"
-					height="16"
-					alt="■"
-					class="object-contain"
-				/>
-				{item.label}
-			</div>
-		{/if}
-	</li>
-{/each}
-
+					<li
+						style="padding-left: {Number(item.indent ?? 0) *
+							1.25}rem;"
+					>
+						{#if item.href}
+							<a
+								href={item.href}
+								aria-current={item.href === "/music"
+									? page.url.pathname.startsWith("/music")
+									: item.href === "/fanworks"
+										? page.url.pathname.startsWith(
+												"/fanworks",
+											)
+										: item.href === "/art"
+											? page.url.pathname.startsWith(
+													"/art",
+												)
+											: page.url.pathname === item.href}
+							>
+								<img
+									src={item.icon}
+									width="16"
+									height="16"
+									alt="■"
+									class="object-contain"
+								/>
+								{item.label}
+							</a>
+						{:else}
+							<div>
+								<img
+									src={item.icon}
+									width="16"
+									height="16"
+									alt="■"
+									class="object-contain"
+								/>
+								{item.label}
+							</div>
+						{/if}
+					</li>
+				{/each}
 			</ul>
 		</nav>
 

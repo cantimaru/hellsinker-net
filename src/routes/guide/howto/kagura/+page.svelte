@@ -1,8 +1,15 @@
 <script>
 	const names = ["散神無", "劫殺", "緋輪", "神弥"];
-	const subs = [ "MOON CRADLE", "ECLIPTIC CHARIOT", "INFERNAL SABBATH", "XANTHEZ" ];
+	const subs = [
+		"MOON CRADLE",
+		"ECLIPTIC CHARIOT",
+		"INFERNAL SABBATH",
+		"XANTHEZ",
+	];
 	let active = $state(null);
-	function select(i) { active = active === i ? null : i; }
+	function select(i) {
+		active = active === i ? null : i;
+	}
 </script>
 
 <svelte:head>
@@ -128,6 +135,10 @@
 		pointer-events: none;
 	}
 
-	.eng:hover { color: black; }
-	.shotinfo { margin-top: 1rem; }
+	.eng:hover {
+		color: black;
+	}
+	.shotinfo {
+		margin-top: 1rem;
+	}
 </style>

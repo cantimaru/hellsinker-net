@@ -2,13 +2,38 @@
 	import { page } from "$app/state";
 	import { segments } from "$lib/segments.js";
 	import blueArrow from "$lib/assets/navIco/p_blue.gif";
-	const seqorder = [ "tutorial", "1B", "2B", "3B", "1L", "2L", "3L", "4", "5", "shrine", "6", "7", "8", "ex1", "ex2", ];
+	const seqorder = [
+		"tutorial",
+		"1B",
+		"2B",
+		"3B",
+		"1L",
+		"2L",
+		"3L",
+		"4",
+		"5",
+		"shrine",
+		"6",
+		"7",
+		"8",
+		"ex1",
+		"ex2",
+	];
 	let { children, after } = $props();
-	const thisseg = $derived(	page.params.id ?? page.url.pathname.split("/").filter(Boolean).at(-1), );
+	const thisseg = $derived(
+		page.params.id ?? page.url.pathname.split("/").filter(Boolean).at(-1),
+	);
 	const entry = $derived(segments.find((s) => s.id === thisseg));
 	const p = $derived(entry?.page ?? {});
-	const sshot = $derived( `/img/segment/${p.sshot ?? thisseg.toLowerCase()}.png`, );
-	const head = $derived({ src: "/img/segment/head.png", opacity: 0.2, rotate: 0, ...p.head, });
+	const sshot = $derived(
+		`/img/segment/${p.sshot ?? thisseg.toLowerCase()}.png`,
+	);
+	const head = $derived({
+		src: "/img/segment/head.png",
+		opacity: 0.2,
+		rotate: 0,
+		...p.head,
+	});
 	const navseq = $derived(
 		seqorder
 			.map((id) => segments.find((segment) => segment.id === id))
@@ -19,9 +44,7 @@
 	);
 	const prev = $derived(index > 0 ? navseq[index - 1] : null);
 	const next = $derived(
-		index >= 0 && index < navseq.length - 1
-			? navseq[index + 1]
-			: null,
+		index >= 0 && index < navseq.length - 1 ? navseq[index + 1] : null,
 	);
 </script>
 
@@ -198,7 +221,14 @@
 		gap: 0.4em;
 	}
 
-	.arrow { height: 0.9em; width: auto; }
-	.arrow.back { rotate: 180deg; }
-	.pager a:hover { text-decoration: underline; }
+	.arrow {
+		height: 0.9em;
+		width: auto;
+	}
+	.arrow.back {
+		rotate: 180deg;
+	}
+	.pager a:hover {
+		text-decoration: underline;
+	}
 </style>

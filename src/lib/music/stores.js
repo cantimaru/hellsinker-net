@@ -20,7 +20,7 @@ export const index = writable(0);
 /** @type {import("svelte/store").Writable<PlayerTrack[]>} */
 export const playlist = writable([]);
 
-export const trackList = writable([
+export const trackList = [
 	{
 		track: "TR_00",
 		fanTitle: "THE GRAVEYARD",
@@ -167,7 +167,7 @@ export const trackList = writable([
 		desc: "Bad ending theme.",
 	},
 	{
-		track: "TR_24",
+    track: "TR_24",
 		fanTitle: "SHRINE OF FAREWELL",
 		link: "/files/Hellsinker OST/24 Shrine Of Farewell.flac",
 		desc: "Mausoleum",
@@ -315,9 +315,9 @@ export const trackList = writable([
 		desc: `Originally a seperate track on TONNORs SoundCloud of which an older variation exists.`,
 		motifs: ["TR_00"],
 	},
-]);
+];
 
-export const unusedTrackList = writable([
+export const unusedTrackList = [
 	{
 		track: "p_c_3a",
 		fanTitle: "Knows Only Blazing",
@@ -390,62 +390,62 @@ export const unusedTrackList = writable([
 		desc: `An alternative version of segment 6s second half. Immediately has some additional synths to add to the pressure,
 			but is otherwise identical. Maybe it couldve been an alternatively-triggered version.`,
 	},
-]);
+];
 
-export const demo95Tracklist = writable([
+export const demo95Tracklist = [
 	{
 		track: "menu",
-
+        link:"",
 		desc: "Menu theme. Why do I feel like I just downloaded a keygen?",
 	},
 	{
 		track: "gameover",
-
+        link:"",
 		desc: "Has the awesome prayer motif.",
 	},
 	{
 		track: "hs_stg1",
-
+        link:"",
 		desc: "Segment 1 Lead. The lead wind-sounding synth and electric piano sounds like it was carried over.",
 	},
 	{
 		track: "hs_stg2",
-
+        link:"",
 		desc: "Segment 2 Lead. MIDI goodness. Much more subdued.",
 	},
 	{
 		track: "hs_stg3",
-
+        link:"",
 		desc: `Segment 3 Behind. My suspicions over it being a leftover that wasnt quite touched up
         in the final game feels vindicated.`,
 	},
 	{
 		track: "hs_stg4",
-
+        link:"",
 		desc: `Segment 4. Very much familiar but arguably more upbeat and akin to the arcade feeling.`,
 	},
 	{
 		track: "hs_boss1",
-
+        link:"",
 		desc: `Boss theme.`,
 	},
 	{
 		track: "hs_boss4",
-
+        link:"",
 		desc: `Rusted Dragon theme. Organs galore. Doesnt seem like it crossed over in any way aside from the melody a minute in.
         Feels more "scary"...`,
 	},
 	{
 		track: "hs_boss3",
-
+        link:"",
 		desc: `Unused boss theme that seems left behind. Theorized to be the shrine theme.`,
 	},
 	{
 		track: "shrine",
-
+        link:"",
 		desc: `A short 9 second loop featuring chimes and chants. Feels more like a WIP intermission. Was also from v0.95`,
 	},
-]);
+];
 
 /**
  * Queue a track in the player, or reuse it if it is already queued.

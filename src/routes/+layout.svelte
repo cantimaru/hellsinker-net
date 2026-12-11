@@ -108,7 +108,7 @@
 
 		<footer class="app-footer flex justify-between hs-main">
 			<p class="text-left">
-				<strong>Hellsinker.</strong><br />
+				Hellsinker.<br />
 				© Ruminant's Whimper
 			</p>
 			<p class="text-right ml-auto">

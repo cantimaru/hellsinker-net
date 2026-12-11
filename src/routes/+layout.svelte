@@ -43,6 +43,7 @@
 		{ href: "/archive", label: "Garland Archive", icon: hsSeg },
 		{ href: "/art", label: "Art Gallery", icon: life },
 		{ href: "/tonnor", label: "Tonnor Ludography", icon: blueDiamond },
+		{ href: "/community", label: "Community Archives", icon: greenSquare },
 		{ href: "/site", label: "About HS.Net", icon: hsGly },
 		{ href: "/site/thanks", label: "Thanks", icon: oldStel, indent: 1 },
 	];

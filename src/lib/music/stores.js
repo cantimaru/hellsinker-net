@@ -25,178 +25,178 @@ export const trackList = writable([
 		track: "TR_00",
 		fanTitle: "THE GRAVEYARD",
 		link: "/files/Hellsinker OST/01 Menu 1.flac",
-        desc: "Title theme.",
+		desc: "Title theme.",
 	},
 	{
 		track: "TR_01",
 		fanTitle: "EDGE OF THE GARDEN",
 		link: "/files/Hellsinker OST/02 Segment 1b.flac",
-        desc: "SEGMENT 1 BEHIND",
+		desc: "SEGMENT 1 BEHIND",
 	},
 	{
 		track: "TR_02",
 		fanTitle: "AN AWESOME PRAYER",
 		link: "/files/Hellsinker OST/03 Segment 1-2 - Boss.flac",
-        desc: "General Boss Theme",
+		desc: "General Boss Theme",
 	},
 	{
 		track: "TR_03",
 		fanTitle: "OFF THE GULF OF SECT",
 		link: "/files/Hellsinker OST/04 Segment 2b.flac",
-        desc: "SEGMENT 2 BEHIND",
+		desc: "SEGMENT 2 BEHIND",
 	},
 	{
 		track: "TR_04",
 		fanTitle: "OPPOSITE OF THE VEIL",
 		link: "/files/Hellsinker OST/05 Segment 3b.flac",
-        desc: "SEGMENT 3 BEHIND",
+		desc: "SEGMENT 3 BEHIND",
 		motifs: ["TR_02"],
 	},
 	{
 		track: "TR_05",
 		fanTitle: "SECRET PASSAGE",
 		link: "/files/Hellsinker OST/06 Segment 4.flac",
-        desc: "SEGMENT 4",
+		desc: "SEGMENT 4",
 	},
 	{
 		track: "TR_06",
 		fanTitle: "RUSTED DRAGON",
 		link: "/files/Hellsinker OST/07 Segment 4 - Boss.flac",
-        desc: "Rusted Dragon Boss Theme",
+		desc: "Rusted Dragon Boss Theme",
 	},
 	{
 		track: "TR_07",
 		fanTitle: "DRIVING FACTOR",
 		link: "/files/Hellsinker OST/08 Menu 2 (Original Factor).flac",
-        desc: "2nd title theme.",
+		desc: "2nd title theme.",
 	},
 	{
 		track: "TR_08",
 		fanTitle: "DECIDE DESTINATION",
 		link: "/files/Hellsinker OST/09 Segment Select.flac",
-        desc: "Choosing between LEAD or BEHIND.",
+		desc: "Choosing between LEAD or BEHIND.",
 	},
 	{
 		track: "TR_09",
 		fanTitle: "ENTERING TO GARDEN",
 		link: "/files/Hellsinker OST/10 Segment 1l.flac",
-        desc: "SEGMENT 1 LEAD",
+		desc: "SEGMENT 1 LEAD",
 		motifs: ["TR_01", "TR_07"],
 	},
 	{
 		track: "TR_10",
 		fanTitle: "UNBREAKABLE CHAIN",
 		link: "/files/Hellsinker OST/11 Segment 2l.flac",
-        desc: "SEGMENT 2 LEAD",
+		desc: "SEGMENT 2 LEAD",
 	},
 	{
 		track: "TR_11",
 		fanTitle: "SCARLET QUEEN",
 		link: "/files/Hellsinker OST/12 Segment 2l - Secret Boss.flac",
-        desc: "Secret form of the Scarlet Queen fight.",
+		desc: "Secret form of the Scarlet Queen fight.",
 		motifs: ["TR_02"],
 	},
 	{
 		track: "TR_12",
 		fanTitle: "INVISIBLE CRACKS",
 		link: "/files/Hellsinker OST/13 Segment 3l.flac",
-        desc: "SEGMENT 3 LEAD",
+		desc: "SEGMENT 3 LEAD",
 	},
 	{
 		track: "TR_13",
 		fanTitle: "WATCHING THE STARS",
 		link: "/files/Hellsinker OST/14 Text.flac",
-        desc: "Intermission theme.",
+		desc: "Intermission theme.",
 	},
 	{
 		track: "TR_14",
 		fanTitle: "ON THE MEDALLION",
 		link: "/files/Hellsinker OST/15 Segment 5 - Sol.flac",
-        desc: "SEGMENT 5 - SOL Side",
+		desc: "SEGMENT 5 - SOL Side",
 		motifs: ["TR_06"],
 	},
 	{
 		track: "TR_15",
 		fanTitle: "ENIGMATIC UTERUS",
 		link: "/files/Hellsinker OST/16 Segment 5 - Luna.flac",
-        desc: "SEGMENT 5 - LUNA Side",
+		desc: "SEGMENT 5 - LUNA Side",
 		motifs: ["TR_14"],
 	},
 	{
 		track: "TR_16",
 		fanTitle: "PERPETUAL CALENDAR",
 		link: "/files/Hellsinker OST/17 Segment 5 - Boss (Sol).flac",
-        desc: "Perpetual Calendar Boss Theme, Sol side.",
+		desc: "Perpetual Calendar Boss Theme, Sol side.",
 	},
 	{
 		track: "TR_17",
 		fanTitle: "THE GREAT CLOCK",
 		link: "/files/Hellsinker OST/18 Segment 5 - Boss (Luna).flac",
-        desc: "Perpetual Calendar Boss Theme, Luna side.",
+		desc: "Perpetual Calendar Boss Theme, Luna side.",
 		motifs: ["TR_16"],
 	},
 	{
 		track: "TR_18",
 		fanTitle: "INTO CARDINAL",
 		link: "/files/Hellsinker OST/19 Segment 6a.flac",
-        desc: "SEGMENT 6s introduction.",
+		desc: "SEGMENT 6s introduction.",
 		motifs: ["TR_00"],
 	},
 	{
 		track: "TR_19",
 		fanTitle: "CAVITIES OF DELUSION",
 		link: "/files/Hellsinker OST/20 Segment 6b.flac",
-        desc: "SEGMENT 6s theme.",
+		desc: "SEGMENT 6s theme.",
 	},
 	{
 		track: "TR_20-21",
 		fanTitle: "PAST RISINGS AGAIN",
 		link: "/files/Hellsinker OST/21 Segment 6 - Boss.flac",
-        desc: "Dawn and Dusks / Apostles of the Seed boss theme. Is, in fact, a remix of Radio Zondes boss music.",
+		desc: "Dawn and Dusks / Apostles of the Seed boss theme. Is, in fact, a remix of Radio Zondes boss music.",
 	},
 	{
 		track: "TR_22",
 		fanTitle: "MASTERLESS AND LOST",
 		link: "/files/Hellsinker OST/22 Segment 7.flac",
-        desc: "Entirety of SEGMENT 7s theme.",
+		desc: "Entirety of SEGMENT 7s theme.",
 	},
 	{
 		track: "TR_23",
 		fanTitle: "We are Prayer.",
 		link: "/files/Hellsinker OST/23 Ending (Segment 7).flac",
-        desc: "Bad ending theme.",
+		desc: "Bad ending theme.",
 	},
 	{
 		track: "TR_24",
 		fanTitle: "SHRINE OF FAREWELL",
 		link: "/files/Hellsinker OST/24 Shrine Of Farewell.flac",
-        desc: "Mausoleum",
+		desc: "Mausoleum",
 	},
 	{
 		track: "TR_25",
 		fanTitle: "DESTINATION",
 		link: "/files/Hellsinker OST/25 Text 2.flac",
-        desc: "SEGMENT 8 intermission.",
+		desc: "SEGMENT 8 intermission.",
 		motifs: ["TR_08"],
 	},
 	{
 		track: "TR_26",
 		fanTitle: "LAST DAWN WILL COME",
 		link: "/files/Hellsinker OST/26 Segment 8a.flac",
-        desc: "SEGMENT 8s introduction.",
+		desc: "SEGMENT 8s introduction.",
 		motifs: ["TR_01"],
 	},
 	{
 		track: "TR_27",
 		fanTitle: "Even if this body feels no sun.",
 		link: "/files/Hellsinker OST/27 Segment 8b - Menu 3 (A Thing Left Behind).flac",
-        desc: "SEGMENT 8s theme, and the 3rd title theme.",
+		desc: "SEGMENT 8s theme, and the 3rd title theme.",
 	},
 	{
 		track: "TR_28-29",
 		fanTitle: "FATAL ATTRACTION",
 		link: "/files/Hellsinker OST/28 Segment 8 - Boss.flac",
-        desc: "The Fatal Attraction be described as Hellsinker...",
+		desc: "The Fatal Attraction be described as Hellsinker...",
 	},
 	{
 		track: "TR_30",
@@ -229,49 +229,49 @@ export const trackList = writable([
 		track: "TR_34",
 		fanTitle: "Brief Honeymoon",
 		link: "/files/Hellsinker OST/33 Name Input.flac",
-		
-        desc: "Name Entry",
+
+		desc: "Name Entry",
 	},
 	{
 		track: "TR_35",
 		fanTitle: "GARLAND",
 		link: "/files/Hellsinker OST/34 Final Boss Lv3a.flac",
-        desc: "Last Boss III",
+		desc: "Last Boss III",
 		motifs: ["TR_23"],
 	},
 	{
 		track: "TR_36",
 		fanTitle: "LOST PROPERTY 771",
 		link: "/files/Hellsinker OST/35 Final Boss Lv3b.flac",
-		
-        desc: "True Finale",
+
+		desc: "True Finale",
 		motifs: ["TR_03", "TR_06"],
 	},
 	{
 		track: "TR_37",
 		fanTitle: "A Thing Left Behind",
 		link: "/files/Hellsinker OST/36 Name Input 2.flac",
-        desc: "Name Entry, Full Clear",
+		desc: "Name Entry, Full Clear",
 		motifs: ["TR_34"],
 	},
 	{
 		track: "TR_38",
 		fanTitle: "MEMENTO",
 		link: "/files/Hellsinker OST/37 Main Menu 4.flac",
-        desc: "4th title theme.",
+		desc: "4th title theme.",
 	},
 	{
 		track: "TR_39",
 		fanTitle: "THE GREAT MAJORITY",
 		link: "/files/Hellsinker OST/38 The Great Majority.flac",
-        desc: "Extra Stage.",
+		desc: "Extra Stage.",
 		motifs: ["TR_14", "TR_15"],
 	},
 	{
 		track: "TR_40",
-        link: "/files/Hellsinker OST/39 The Way Of All Flesh.flac",
+		link: "/files/Hellsinker OST/39 The Way Of All Flesh.flac",
 		fanTitle: "THE WAY OF ALL FLESH",
-        desc: "Second Extra Stage.",
+		desc: "Second Extra Stage.",
 		motifs: [
 			"TR_00",
 			"TR_05",
@@ -287,19 +287,19 @@ export const trackList = writable([
 		track: "TR_41",
 		fanTitle: "THE AFTERIMAGE",
 		link: "40 The [Quadruple One] After Image.flac",
-        desc: "Intermission surrounding THE GREAT MAJORITY.",
+		desc: "Intermission surrounding THE GREAT MAJORITY.",
 	},
 	{
 		track: "TR_42",
 		fanTitle: "ON THE EDGE OF CIRCLE",
 		link: "/files/Hellsinker OST/41 On The Edge Of Circle [Epilogue].flac",
-        desc: "Ending Intermission after THE WAY OF ALL FLESH.",
+		desc: "Ending Intermission after THE WAY OF ALL FLESH.",
 	},
 	{
 		track: "TR_43",
 		fanTitle: "Its Absolutely.",
 		link: "/files/Hellsinker OST/42 Game Over.flac",
-        desc: "Game over, man, game over!",
+		desc: "Game over, man, game over!",
 	},
 	{
 		track: "TR_44",
@@ -321,7 +321,7 @@ export const unusedTrackList = writable([
 	{
 		track: "p_c_3a",
 		fanTitle: "Knows Only Blazing",
-		
+
 		desc: `Song from TONNORs SoundCloud that did not make it into the game. So while it technically isnt "unused",
 			its here because the prototypes of the training themes were also posted on there. Therefore, Id like to imagine
 			it just didnt end up having a place, though I strongly feel itd fit well for a boss rush mode...`,
@@ -329,7 +329,7 @@ export const unusedTrackList = writable([
 	},
 	{
 		track: "hs_cstr_fwin",
-		
+
 		desc: `A short track that is named as part of the True Last Boss filename convention.
 			It may have been something cinematic akin to the intro of DUSK & DAWN given the only appended characters
 			are "in" ("in"tro - 773s is named hs_cstr_fw and TLB3 is just hs_cstr). This is still problematic considering
@@ -395,54 +395,54 @@ export const unusedTrackList = writable([
 export const demo95Tracklist = writable([
 	{
 		track: "menu",
-		
+
 		desc: "Menu theme. Why do I feel like I just downloaded a keygen?",
 	},
 	{
 		track: "gameover",
-		
+
 		desc: "Has the awesome prayer motif.",
 	},
 	{
 		track: "hs_stg1",
-		
+
 		desc: "Segment 1 Lead. The lead wind-sounding synth and electric piano sounds like it was carried over.",
 	},
 	{
 		track: "hs_stg2",
-		
+
 		desc: "Segment 2 Lead. MIDI goodness. Much more subdued.",
 	},
 	{
 		track: "hs_stg3",
-		
+
 		desc: `Segment 3 Behind. My suspicions over it being a leftover that wasnt quite touched up
         in the final game feels vindicated.`,
 	},
 	{
 		track: "hs_stg4",
-		
+
 		desc: `Segment 4. Very much familiar but arguably more upbeat and akin to the arcade feeling.`,
 	},
 	{
 		track: "hs_boss1",
-		
+
 		desc: `Boss theme.`,
 	},
 	{
 		track: "hs_boss4",
-		
+
 		desc: `Rusted Dragon theme. Organs galore. Doesnt seem like it crossed over in any way aside from the melody a minute in.
         Feels more "scary"...`,
 	},
 	{
 		track: "hs_boss3",
-		
+
 		desc: `Unused boss theme that seems left behind. Theorized to be the shrine theme.`,
 	},
 	{
 		track: "shrine",
-		
+
 		desc: `A short 9 second loop featuring chimes and chants. Feels more like a WIP intermission. Was also from v0.95`,
 	},
 ]);

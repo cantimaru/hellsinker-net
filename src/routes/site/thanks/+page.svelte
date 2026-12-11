@@ -36,7 +36,7 @@
 				Radirgy Database
 			</a> Fansite,
 		</p>
-		 and inspiration for this site
+		and inspiration for this site
 	</li>
 </ul>
 

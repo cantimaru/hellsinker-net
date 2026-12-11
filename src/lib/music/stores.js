@@ -1,9 +1,24 @@
 import { writable, get } from "svelte/store";
 
+/**
+ * A track the audio player can play.
+ * @typedef {{ title: string; artist: string; file: string }} PlayerTrack
+ */
+
+/**
+ * @typedef {"default" | "loading" | "waiting" | "can play some" | "can play all" | "playing" | "seeking"} PlayerStatus
+ */
+
+/** @type {import("svelte/store").Writable<HTMLAudioElement | undefined>} */
 export const audioPlayer = writable();
+/** @type {import("svelte/store").Writable<PlayerStatus>} */
 export const status = writable("default");
 export const isPlaying = writable(false);
 export const index = writable(0);
+
+/** Tracks queued in the audio player. */
+/** @type {import("svelte/store").Writable<PlayerTrack[]>} */
+export const playlist = writable([]);
 
 export const trackList = writable([
     {
@@ -374,6 +389,43 @@ export const demo95Tracklist = writable([
     },
 ]);
 
-export const addTrack = (/** @type {{ track: string; fanTitle: string; desc: string; motifs?: undefined; } | { track: string; fanTitle: string; desc: string; motifs: string[]; }} */ track) => {
-	trackList.update(v => [...v, track])
+/**
+ * Queue a track in the player, or reuse it if it is already queued.
+ * @param {PlayerTrack} track
+ * @returns {number} the track's position in the playlist
+ */
+export const addTrack = (track) => {
+	const existing = get(playlist).findIndex((t) => t.file === track.file);
+	if (existing !== -1) return existing;
+	playlist.update((v) => [...v, track]);
+	return get(playlist).length - 1;
+};
+
+/** Load the playlist entry at `i` into the audio element. */
+export const loadTrack = (/** @type {number} */ i) => {
+	const audio = get(audioPlayer);
+	const track = get(playlist)[i];
+	if (!audio || !track) return;
+	index.set(i);
+	status.set("loading");
+	audio.src = track.file;
+	audio.load();
+};
+
+export const playTrack = () => {
+	const audio = get(audioPlayer);
+	if (!audio || !audio.src) return;
+	isPlaying.set(true);
+	audio.play().catch(() => isPlaying.set(false));
+};
+
+export const pauseTrack = () => {
+	get(audioPlayer)?.pause();
+	isPlaying.set(false);
+};
+
+/** Load the playlist entry at `i` and start playing it. */
+export const playIndex = (/** @type {number} */ i) => {
+	loadTrack(i);
+	playTrack();
 };

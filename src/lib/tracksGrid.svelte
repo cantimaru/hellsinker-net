@@ -9,10 +9,11 @@
 			<div class="flex items-justify justify-between">
 				<h2 class="trackid">{track.track}</h2>
 				<!-- play button goes here opposite of title -->
-				<h2 class="text-amber-100">PLAY BUTTON HERE</h2>
+				<h2 class="text-amber-100">PLAY BUTTON HERE</h2> 
+				<!-- TODO: each displayed track manages their own play button (tracks within the same page all exist within their own playlists)  -->
 			</div>
 			<h4 class="fan-title">{track.fanTitle}</h4>
-
+			<!-- TODO: the boxes should be sized only to include name & fantitle and expand (in an always on top way without resizing the page) to show the description and things like that) -->
 			<span class="track-desc">
 				{track.desc || "Description goes here."}
 				{#if track.motifs}

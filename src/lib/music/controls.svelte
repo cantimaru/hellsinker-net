@@ -42,7 +42,7 @@
 		loadTrack($index);
 	});
 </script>
-
+<!-- FUN FACT: we have this thing below because we don't like disabled people -->
 <!-- svelte-ignore a11y_media_has_caption -->
 <audio
 	bind:this={$audioPlayer}
@@ -124,7 +124,7 @@
 
 	<!-- 	</div> -->
 </div>
-
+<!-- TODO: music player controls should be hidden until a track is initialized where it then stays always on top in a corner (or segment of the screen rather) until manually closed, also persists through routes & things like that -->
 <style>
 	audio {
 		display: none;

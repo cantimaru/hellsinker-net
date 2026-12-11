@@ -193,12 +193,12 @@
 		padding: 1rem;
 		border-right: 1px solid #ddd;
 	}
-
-	.app-content {
+	/* deprecated wrapper for posterity */
+	/* .app-content {
 		grid-column: 2;
 		padding: 2rem;
 		background-color: white;
-	}
+	} */
 
 	.wrapper {
 		padding: 2rem;

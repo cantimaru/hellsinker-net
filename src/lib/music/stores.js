@@ -317,11 +317,39 @@ export const trackList = [
 	},
 ];
 
+// unused tracks are stored on my homelab in the bbt_pak naming scheme so i genuinely dont know what maps to what so im just gonna place it here for now so that i can fix this later when i know what goes where
+// all of them are prefixed with their proper pathing so just ctrl alt l that whole gay string and u can paste em in ezpz
+/*
+bbt_pak-0000000001.ogg
+bbt_pak-0000000005.ogg
+bbt_pak-0000000006.ogg
+bbt_pak-0000000007.ogg
+bbt_pak-0000000008.ogg
+bbt_pak-0000000009.ogg
+bbt_pak-0000000011.ogg
+bbt_pak-0000000012.ogg
+bbt_pak-0000000013.ogg
+bbt_pak-0000000016.ogg
+bbt_pak-0000000017.ogg
+bbt_pak-0000000018.ogg
+bbt_pak-0000000022.ogg
+bbt_pak-0000000030.ogg
+bbt_pak-0000000033.ogg
+bbt_pak-0000000037.ogg
+bbt_pak-0000000041.ogg
+bbt_pak-0000000052.ogg
+bbt_pak-0000000053.ogg
+bbt_pak-0000000055.ogg
+bbt_pak-0000000057.ogg
+bbt_pak-0000000059.ogg
+*/
+
 export const unusedTrackList = [
 	{
 		track: "p_c_3a",
 		fanTitle: "Knows Only Blazing",
 
+		link: "/files/Hellsinker Unused OST/",
 		desc: `Song from TONNORs SoundCloud that did not make it into the game. So while it technically isnt "unused",
 			its here because the prototypes of the training themes were also posted on there. Therefore, Id like to imagine
 			it just didnt end up having a place, though I strongly feel itd fit well for a boss rush mode...`,
@@ -330,6 +358,7 @@ export const unusedTrackList = [
 	{
 		track: "hs_cstr_fwin",
 
+		link: "/files/Hellsinker Unused OST/",
 		desc: `A short track that is named as part of the True Last Boss filename convention.
 			It may have been something cinematic akin to the intro of DUSK & DAWN given the only appended characters
 			are "in" ("in"tro - 773s is named hs_cstr_fw and TLB3 is just hs_cstr). This is still problematic considering
@@ -340,53 +369,64 @@ export const unusedTrackList = [
 	},
 	{
 		track: "hs_boss2",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An unused boss theme for awesome prayers. Given the gap found in v0.95 filenames,
 			it was probably a remnant from that prototype.`,
 	},
 	{
 		track: "HS_TASK_OLD",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An unused track that implies to have possibly been the old BEHIND/LEAD selection screen, if not some other menu.`,
 	},
 	{
 		track: "way_of_all_flesh",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An alternative mix EX2: THE WAY OF ALL FLESH. Mostly more subdued and quiet with some different basses and synths.
 			Practically missing THE GRAVEYARDs leitmotif. (TODO: Wait, where is the final version loaded from/the filename?)`,
 	},
 	{
 		track: `CHRONIC_PAIN`,
+		link: "/files/Hellsinker Unused OST/",
 		desc: `A 1:20 minute track with howling winds and an ominous organ humming in the background, seemingly an unused credits track.`,
 	},
 	{
 		track: `gameover2`,
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An alternative "GAME OVER" track.`,
 	},
 	{
 		track: `hs_inter2`,
+		link: "/files/Hellsinker Unused OST/",
 		desc: `A long track, possibly an intermission theme given its strong connection to THE GREAT MAJORITY in particular.`,
 		motifs: ["TR_39"],
 	},
 	{
 		track: `hs_cs_sol`,
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An alternative variant of the TLB3 section 2 track, less complex and structured in its sound design, also tonally a lot more tame.
 			(TODO: I have the same burning curiosity with EX2, last time Ill mention it)`,
 	},
 	{
 		track: "hs_inter6",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `Freakishly jazzy for Hellsinker. Completely alien to the soundtrack that was and is.
 			Perhaps it couldve fit one of the lengthier unused intermission scripts?
 			A theory is that it has to do with the unused briefings such as int_w_ex and arsenal.`,
 	},
 	{
 		track: "hs_stg5",
+		link: "/files/Hellsinker Unused OST/",
 		desc: "An alternative version of stage 5s SOL side, ON THE MEDALLION. A little bit thumpier.",
 	},
 	{
 		track: "hs_stg6",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An alternative version of segment 7s, MASTERLESS AND LOST. The body is noticably different
 			in its mixing, and the boss section feels a lot "lighter."`,
 	},
 	{
 		track: "hs_stg7b",
+		link: "/files/Hellsinker Unused OST/",
 		desc: `An alternative version of segment 6s second half. Immediately has some additional synths to add to the pressure,
 			but is otherwise identical. Maybe it couldve been an alternatively-triggered version.`,
 	},

@@ -320,28 +320,28 @@ export const trackList = [
 // unused tracks are stored on my homelab in the bbt_pak naming scheme so i genuinely dont know what maps to what so im just gonna place it here for now so that i can fix this later when i know what goes where
 // all of them are prefixed with their proper pathing so just ctrl alt l that whole gay string and u can paste em in ezpz
 /*
-bbt_pak-0000000001.ogg
-bbt_pak-0000000005.ogg
+bbt_pak-0000000001.ogg | https://youtu.be/R-g1uIvmrNY?si=F8jbRhIPjGxUPW3N
+bbt_pak-0000000005.ogg 
 bbt_pak-0000000006.ogg
-bbt_pak-0000000007.ogg
+bbt_pak-0000000007.ogg | shrine.ogg
 bbt_pak-0000000008.ogg
-bbt_pak-0000000009.ogg
-bbt_pak-0000000011.ogg
+bbt_pak-0000000009.ogg | alt mix of ex1
+bbt_pak-0000000011.ogg | https://youtu.be/mLsU3E6QMbg?si=O9bo0oeDEVFofuw6 (alternative credits track?)
 bbt_pak-0000000012.ogg
 bbt_pak-0000000013.ogg
 bbt_pak-0000000016.ogg
 bbt_pak-0000000017.ogg
 bbt_pak-0000000018.ogg
-bbt_pak-0000000022.ogg
-bbt_pak-0000000030.ogg
-bbt_pak-0000000033.ogg
-bbt_pak-0000000037.ogg
-bbt_pak-0000000041.ogg
-bbt_pak-0000000052.ogg
-bbt_pak-0000000053.ogg
-bbt_pak-0000000055.ogg
-bbt_pak-0000000057.ogg
-bbt_pak-0000000059.ogg
+bbt_pak-0000000022.ogg | https://youtu.be/S6vnS0vDIqo?si=8BU5T3pq0vASC0On
+bbt_pak-0000000030.ogg | alt mix of tlb2
+bbt_pak-0000000033.ogg | https://youtu.be/aZT5gsDcwzc?si=XFTc0BhRIfKhrVz2
+bbt_pak-0000000037.ogg | https://youtu.be/bIwh9fBlml4?si=3uP_-xTg7rM-xjVr
+bbt_pak-0000000041.ogg | https://youtu.be/CMOBm4K2fEY?si=3UXLPDSSN6CY3lVc
+bbt_pak-0000000052.ogg | hs_stg4.ogg
+bbt_pak-0000000053.ogg | alt mix of seg 5 sol cathedral
+bbt_pak-0000000055.ogg | alt mix of seg 7 
+bbt_pak-0000000057.ogg | alt mix of seg 6 body (tr_19)
+bbt_pak-0000000059.ogg | alt mix of behind/lead select screen
 */
 
 export const unusedTrackList = [

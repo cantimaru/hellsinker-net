@@ -9,79 +9,87 @@
 <details class="dlg">
 	<summary class="hs-ui">DEADLIAR DIALOGUE</summary>
 	<Dialogue name="DEADLIAR" img="dl.png">
-		That's a lot of confetti... Looks grander than the last time. Don't you
-		think?
+		It's been a while, but that's some thick confetti.
+		Isn't there even more of it than before?
 	</Dialogue>
 
 	<Dialogue name="TOBARI-MARU" img="tobari.png">
-		I can't tell if it's because they know or not, but at least it's not
-		harmful.
+		Whether there's more or not, maybe it didn't go well for them last time.
+		Not that I know they'd have any sense of that.
 	</Dialogue>
 
 	<Dialogue name="SUZU" img="suzu.png">
-		...... This is overlord, over. Do you read me? Report status.
+		*......* *......*<br>
+		HQ here, HQ here. This is Mikura. Requesting a response. Can you hear me?
 	</Dialogue>
 
 	<Dialogue name="TOBARI-MARU" img="tobari.png">
-		Looks like we're connected. The protective talismans don't do much, for
-		how many there are.
+		Oh, seems we're connected. For all its thickness, that [Screening Talisman]
+		storm is useless once you're through.
 	</Dialogue>
 
 	<Dialogue name="DEADLIAR" img="dl.png">
-		This is DEADLIAR. I read you. We're through the chaff now. Repeat, we've
-		cleared the chaff.
+		DEADLIAR here. I read you. We've just broken through the chaff layer.
+		Repeat: we are through the chaff layer.
 	</Dialogue>
 
 	<Dialogue name="SUZU" img="suzu.png">
-		The high-altitude hookup seems fine. Looks like your misteltoe's
-		augmentations are working, too.
+		High-altitude relay comms looks good. It seems boosting the Mistletoe's
+		senses wasn't a waste after all.
 	</Dialogue>
 
 	<Dialogue name="TOBARI-MARU" img="tobari.png">
-		Hmph! They'd better be, for all that tinkering. My ears are still
+		Humph! For all that tinkering, it better not be. Seriously, my ears are still
 		ringing!
 	</Dialogue>
 
 	<Dialogue name="DEADLIAR" img="dl.png">
-		Nothing to do but stay in satellite mode... SUZU. Situation is steady
-		here, but how's the backup faring?
+		It's unavoidable with our current satellite rights...
+		SUZU. Our situation's clear at the moment.
+		How's the strike on the ambush force going?
 	</Dialogue>
 
 	<Dialogue name="SUZU" img="suzu.png">
-		Very little resistance. Long-range bombardment is worse for them, but
-		they're on time.
+		Targets are thin. They've got the longer route,
+		but with nothing in the way,
+		they'll have time to spare.
 	</Dialogue>
 
 	<Dialogue name="TOBARI-MARU" img="tobari.png">
-		I'll be really mad if you've bothered me with all this just to up and
-		lose.
+		After making me go through all this trouble,
+		if you pathetically show up as good as dead
+		one more time... I won’t forgive you!
 	</Dialogue>
 
 	<Dialogue name="DEADLIAR" img="dl.png">
-		I think we're getting feedback, SUZU. I'm disconnecting until we reach
-		the next objective.
+		...Anyway, right now this ringing in
+		MY ears is getting annoying.
+		I'll call back once we reach the next objective.
 	</Dialogue>
 </details>
 
 <details class="dlg">
 	<summary class="hs-ui">DEADLIAR DIALOGUE (2)</summary>
 	<Dialogue name="DEADLIAR" img="dl.png">
-		Headquarters, this is DEADLIAR. We're approaching the objective. Target
-		confirmed, as expected.
+		HQ, we're at the objective.
+		Target confirmed at the expected position.
+		Everything's proceeding on-schedule.
 	</Dialogue>
 
 	<Dialogue name="SUZU" img="suzu.png">
-		The others are still engaged, but they've countered the long-range
-		artillery. Looking good.
+		The others are still in the thick of it,
+		but the long-range artillery's shut down.
+		Feels nice when things go exactly as planned.
 	</Dialogue>
 
 	<Dialogue name="TOBARI-MARU" img="tobari.png">
-		We'll be fine as long as there aren't any distractions. The others
-		should have a good fight, too.
+		As long as nothing butts in, good enough.
+		At the very least, that thing should do
+		as something to vent my frustrations on.
 	</Dialogue>
 
 	<Dialogue name="DEADLIAR" img="dl.png">
-		Whatever. I'll be glad if things don't get any worse than they already
-		are.
+		If it's my say, I'd rather hope
+		that I don't feel much worse than this.
 	</Dialogue>
 </details>

@@ -14,7 +14,6 @@
 	font-family: "Hellsinker UI";
 	src:
 		local("hellsinker"),
-		local("hellsinker"),
 		url("hellsinker.woff2") format("woff2"),
 		url("hellsinker.woff") format("woff");
 	font-weight: normal;
@@ -26,9 +25,30 @@
 	font-family: "Unnamed771";
 	src:
 		local("Unnamed771"),
-		local("Unnamed771"),
 		url("Unnamed771.woff2") format("woff2"),
 		url("Unnamed771.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Garland-M";
+	src:
+		local("Garland-M"),
+		url("Garland-M.woff2") format("woff2"),
+		url("Garland-M.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Garland-S";
+	src:
+		local("Garland-S"),
+		url("Garland-S.woff2") format("woff2"),
+		url("Garland-S.woff") format("woff");
 	font-weight: normal;
 	font-style: normal;
 	font-display: swap;
